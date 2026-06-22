@@ -1,0 +1,275 @@
+==== Episode seed=0 ====
++---------+
+|R: | : :G|
+| : | : : |
+|[43m [0m: : : : |
+| | : | : |
+|[35mY[0m| : |[34;1mB[0m: |
++---------+
+  (North)
+
+  step=  1 action=North    reward=-1 cumulative=-1
++---------+
+|R: | : :G|
+| : | : : |
+| :[43m [0m: : : |
+| | : | : |
+|[35mY[0m| : |[34;1mB[0m: |
++---------+
+  (East)
+
+  step=  2 action=East     reward=-1 cumulative=-2
++---------+
+|R: | : :G|
+| : | : : |
+| : :[43m [0m: : |
+| | : | : |
+|[35mY[0m| : |[34;1mB[0m: |
++---------+
+  (East)
+
+  step=  3 action=East     reward=-1 cumulative=-3
++---------+
+|R: | : :G|
+| : | : : |
+| : : :[43m [0m: |
+| | : | : |
+|[35mY[0m| : |[34;1mB[0m: |
++---------+
+  (East)
+
+  step=  4 action=East     reward=-1 cumulative=-4
++---------+
+|R: | : :G|
+| : | : : |
+| : : : : |
+| | : |[43m [0m: |
+|[35mY[0m| : |[34;1mB[0m: |
++---------+
+  (South)
+
+  step=  5 action=South    reward=-1 cumulative=-5
++---------+
+|R: | : :G|
+| : | : : |
+| : : : : |
+| | : | : |
+|[35mY[0m| : |[34;1m[43mB[0m[0m: |
++---------+
+  (South)
+
+  step=  6 action=South    reward=-1 cumulative=-6
++---------+
+|R: | : :G|
+| : | : : |
+| : : : : |
+| | : | : |
+|[35mY[0m| : |[42mB[0m: |
++---------+
+  (Pickup)
+
+  step=  7 action=Pickup   reward=-1 cumulative=-7
++---------+
+|R: | : :G|
+| : | : : |
+| : : : : |
+| | : |[42m_[0m: |
+|[35mY[0m| : |B: |
++---------+
+  (North)
+
+  step=  8 action=North    reward=-1 cumulative=-8
++---------+
+|R: | : :G|
+| : | : : |
+| : : :[42m_[0m: |
+| | : | : |
+|[35mY[0m| : |B: |
++---------+
+  (North)
+
+  step=  9 action=North    reward=-1 cumulative=-9
++---------+
+|R: | : :G|
+| : | : : |
+| : :[42m_[0m: : |
+| | : | : |
+|[35mY[0m| : |B: |
++---------+
+  (West)
+
+  step= 10 action=West     reward=-1 cumulative=-10
++---------+
+|R: | : :G|
+| : | : : |
+| :[42m_[0m: : : |
+| | : | : |
+|[35mY[0m| : |B: |
++---------+
+  (West)
+
+  step= 11 action=West     reward=-1 cumulative=-11
++---------+
+|R: | : :G|
+| : | : : |
+|[42m_[0m: : : : |
+| | : | : |
+|[35mY[0m| : |B: |
++---------+
+  (West)
+
+  step= 12 action=West     reward=-1 cumulative=-12
++---------+
+|R: | : :G|
+| : | : : |
+| : : : : |
+|[42m_[0m| : | : |
+|[35mY[0m| : |B: |
++---------+
+  (South)
+
+  step= 13 action=South    reward=-1 cumulative=-13
++---------+
+|R: | : :G|
+| : | : : |
+| : : : : |
+| | : | : |
+|[35m[42mY[0m[0m| : |B: |
++---------+
+  (South)
+
+  step= 14 action=South    reward=-1 cumulative=-14
++---------+
+|R: | : :G|
+| : | : : |
+| : : : : |
+| | : | : |
+|[35m[34;1m[43mY[0m[0m[0m| : |B: |
++---------+
+  (Dropoff)
+
+  step= 15 action=Dropoff  reward=+20 cumulative=+6
+--> DELIVERED total=+6 steps=15
+
+==== Episode seed=1 ====
++---------+
+|[35mR[0m: | : :G|
+| : | : : |
+| : : :[43m [0m: |
+| | : | : |
+|Y| : |[34;1mB[0m: |
++---------+
+  (East)
+
+  step=  1 action=East     reward=-1 cumulative=-1
++---------+
+|[35mR[0m: | : :G|
+| : | : : |
+| : : : : |
+| | : |[43m [0m: |
+|Y| : |[34;1mB[0m: |
++---------+
+  (South)
+
+  step=  2 action=South    reward=-1 cumulative=-2
++---------+
+|[35mR[0m: | : :G|
+| : | : : |
+| : : : : |
+| | : | : |
+|Y| : |[34;1m[43mB[0m[0m: |
++---------+
+  (South)
+
+  step=  3 action=South    reward=-1 cumulative=-3
++---------+
+|[35mR[0m: | : :G|
+| : | : : |
+| : : : : |
+| | : | : |
+|Y| : |[42mB[0m: |
++---------+
+  (Pickup)
+
+  step=  4 action=Pickup   reward=-1 cumulative=-4
++---------+
+|[35mR[0m: | : :G|
+| : | : : |
+| : : : : |
+| | : |[42m_[0m: |
+|Y| : |B: |
++---------+
+  (North)
+
+  step=  5 action=North    reward=-1 cumulative=-5
++---------+
+|[35mR[0m: | : :G|
+| : | : : |
+| : : :[42m_[0m: |
+| | : | : |
+|Y| : |B: |
++---------+
+  (North)
+
+  step=  6 action=North    reward=-1 cumulative=-6
++---------+
+|[35mR[0m: | : :G|
+| : | : : |
+| : :[42m_[0m: : |
+| | : | : |
+|Y| : |B: |
++---------+
+  (West)
+
+  step=  7 action=West     reward=-1 cumulative=-7
++---------+
+|[35mR[0m: | : :G|
+| : | : : |
+| :[42m_[0m: : : |
+| | : | : |
+|Y| : |B: |
++---------+
+  (West)
+
+  step=  8 action=West     reward=-1 cumulative=-8
++---------+
+|[35mR[0m: | : :G|
+| :[42m_[0m| : : |
+| : : : : |
+| | : | : |
+|Y| : |B: |
++---------+
+  (North)
+
+  step=  9 action=North    reward=-1 cumulative=-9
++---------+
+|[35mR[0m:[42m_[0m| : :G|
+| : | : : |
+| : : : : |
+| | : | : |
+|Y| : |B: |
++---------+
+  (North)
+
+  step= 10 action=North    reward=-1 cumulative=-10
++---------+
+|[35m[42mR[0m[0m: | : :G|
+| : | : : |
+| : : : : |
+| | : | : |
+|Y| : |B: |
++---------+
+  (West)
+
+  step= 11 action=West     reward=-1 cumulative=-11
++---------+
+|[35m[34;1m[43mR[0m[0m[0m: | : :G|
+| : | : : |
+| : : : : |
+| | : | : |
+|Y| : |B: |
++---------+
+  (Dropoff)
+
+  step= 12 action=Dropoff  reward=+20 cumulative=+9
+--> DELIVERED total=+9 steps=12
