@@ -1,0 +1,34 @@
+[project]
+name = "taxi-rl"
+version = "1.0.0"
+description = "A comprehensive reinforcement learning benchmark for the Gymnasium Taxi-v3 environment."
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+authors = [{ name = "Salar Mokhtari" }]
+license = { text = "MIT" }
+dependencies = [
+    "gymnasium[toy-text]>=1.0.0",
+    "numpy>=1.26",
+    "scipy>=1.11",
+    "pandas>=2.1",
+    "matplotlib>=3.8",
+    "seaborn>=0.13",
+    "imageio>=2.34",
+    "imageio-ffmpeg>=0.5",
+    "tqdm>=4.66",
+    "pillow>=10.0",
+]
+
+[project.optional-dependencies]
+dqn = ["torch>=2.2"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/taxi_rl"]
+
+[tool.uv]
+# Keep the resolution reproducible across machines.
+package = true
